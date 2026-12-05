@@ -1,7 +1,7 @@
 Submission Header: Problem 1 - High-Precision Bond Pricing Engine
-Candidate Name: [Your Full Name]
-Institution & Roll Identifier: VIT | [Your Roll Number]
-GitHub Repository Link: [Your Public GitHub URL]
+Candidate Name: Aditi Srivastava
+Institution & Roll Identifier: VIT Bhopal University | 23BCE10935
+GitHub Repository Link: https://github.com/Ziggyyyyyyyy/yubi-challenge-bond-engine.git
 Target Commit Hash: [3796466189569a3d578f360a0c10e58865ded72a]
 
 1. Problem Definition
