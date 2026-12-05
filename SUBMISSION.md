@@ -1,8 +1,8 @@
-Submission Header: Problem 1 - High-Precision Bond Pricing Engine
-Candidate Name: Aditi Srivastava
-Institution & Roll Identifier: VIT Bhopal University | 23BCE10935
-GitHub Repository Link: https://github.com/Ziggyyyyyyyy/yubi-challenge-bond-engine
-Target Commit Hash: 431cfa1a8e85a02cacac7cff754bb5329eaab55e
+**Submission Header:** Problem 1 - High-Precision Bond Pricing Engine  
+**Candidate Name:** Aditi Srivastava  
+**Institution & Roll Identifier:** VIT Bhopal University | 23BCE10935  
+**GitHub Repository Link:** https://github.com/Ziggyyyyyyyy/yubi-challenge-bond-engine  
+**Target Commit Hash:** 431cfa1a8e85a02cacac7cff754bb5329eaab55e  
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic, low-latency bond valuation engines capable of reconciling complex term-sheet conventions, mid-period accrued interest, non-linear yield-to-price inversions, and institutional demand sensitivity without floating-point drift or convergence failures.
