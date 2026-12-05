@@ -6,7 +6,5 @@ Deterministic, zero-allocation hot-path fixed-income valuation engine built on J
 
 Run the full JUnit 5 invariant test suite and 100,000-bond throughput benchmark end-to-end:
 
-git clone https://github.com/Ziggyyyyyyyy/yubi-challenge-bond-engine.git
-cd yubi-challenge-bond-engine
 ```bash
 mvn clean test exec:java
