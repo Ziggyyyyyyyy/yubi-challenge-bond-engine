@@ -1,6 +1,0 @@
-{
-    "java.configuration.updateBuildConfiguration": "automatic",
-    "java.test.config": {
-        "name": "JUnit5Config"
-    }
-}
