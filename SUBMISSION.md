@@ -2,7 +2,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: [Your Full Name]
 Institution & Roll Identifier: VIT | [Your Roll Number]
 GitHub Repository Link: [Your Public GitHub URL]
-Target Commit Hash: [Exact Commit SHA]
+Target Commit Hash: [3796466189569a3d578f360a0c10e58865ded72a]
 
 1. Problem Definition
 Institutional fixed-income platforms require deterministic, sub-microsecond bond valuation engines capable of reconciling complex term-sheet conventions, mid-period accrued interest, non-linear yield-to-price inversions, and institutional demand sensitivity without floating-point drift or convergence failures.
